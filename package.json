@@ -1,6 +1,6 @@
 {
   "name": "color-generator",
-  "homepage": "https://sanyamsharmaa.github.io/Color-Generator",
+  "homepage": ".",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
